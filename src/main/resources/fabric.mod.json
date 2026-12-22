@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "behindthesign",
+	"version": "${version}",
+	"name": "Behind the Sign",
+	"description": "Open chests, barrels, furnaces, hoppers and other containers straight through the signs and item frames attached to them. Sneak (or hold a key of your choice) to use the sign or item frame instead.",
+	"authors": [],
+	"license": "CC0-1.0",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"io.github.behindthesign.BehindTheSignClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "behindthesign.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
