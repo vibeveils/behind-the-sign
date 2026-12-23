@@ -1,6 +1,6 @@
 # Behind the Sign
 
-A client-side Fabric mod for Minecraft 26.3. Right-clicking a sign or item frame that is attached to a container opens the container.
+A client-side Fabric mod for Minecraft 26.4 and 26.4.1. Right-clicking a sign or item frame that is attached to a container opens the container.
 
 ## Controls
 
